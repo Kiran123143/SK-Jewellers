@@ -1,0 +1,16 @@
+# Environment file — NEVER push this
+.env
+
+# Database dump — contains real data
+project.sql
+
+# Large CSV files — not needed on GitHub
+pincodes.csv
+karnataka_pincodes.csv
+
+# User uploaded images
+PICS/
+
+# OS generated files
+.DS_Store
+Thumbs.db
