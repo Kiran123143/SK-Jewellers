@@ -9,7 +9,13 @@ pincodes.csv
 karnataka_pincodes.csv
 
 # User uploaded images
-PICS/
+PICS/*
+!PICS/no-image.png
+!PICS/bc (41).jpg
+!PICS/bg (46).jpg
+!PICS/bgm (48).jpg
+!PICS/pc2 (40).jpg
+!PICS/pc (43).jpg
 
 # OS generated files
 .DS_Store
